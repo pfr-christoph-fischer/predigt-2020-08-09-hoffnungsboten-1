@@ -10,7 +10,7 @@ summary: "Die Fronten sind verhärtet. Man kann kaum noch miteinder reden. Und u
 source: pfarrplaner
 source_id: "63@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Hoffnungsboten\"."
-audio: audio.mp3
+audio: hoffnungsboten-1.mp3
 audio_duration: "23:28"
 legacy_id: 63
 events:
